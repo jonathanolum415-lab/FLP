@@ -1,0 +1,13 @@
+{
+  "name": "FOREVER LIVING PRODUCTS",
+  "short_name": "FLP",
+  "start_url": "./",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "WhatsApp Image 2026-10-01 at 10.04.20 AM (3).jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    }
+  ]
+}
